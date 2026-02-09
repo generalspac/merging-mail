@@ -139,3 +139,6 @@ dmypy.json
 #others
 .idea/
 __pycache__/
+
+#the txt file generated for recipients
+*.txt
